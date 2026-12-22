@@ -4,6 +4,8 @@ US freelancers have to pay tax four times a year and most guess the amount; this
 
 **Use it online:** [hmsk.life/tools/us-estimated-tax](https://hmsk.life/tools/us-estimated-tax/) (runs in your browser, nothing is sent anywhere).
 
+[![US Estimated Tax: screenshot](https://hmsk.life/assets/images/tools/us-estimated-tax.png)](https://hmsk.life/tools/us-estimated-tax/)
+
 ## What it does
 
 - Self-employment tax (Schedule SE): 92.35 % of net profit, 12.4 % Social Security up to the 2026 wage base of 184,500 (minus W-2 wages), 2.9 % Medicare, Additional Medicare Tax 0.9 % above 200,000 / 250,000 / 125,000. Half of SE tax is deducted from income.
